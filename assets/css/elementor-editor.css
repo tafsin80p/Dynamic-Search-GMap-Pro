@@ -1,0 +1,52 @@
+/* Elementor Editor Styles for GMap Pro Widgets */
+
+.dsgmp-elementor-widget-preview {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 6px;
+    border: 1px solid #e5e5e5;
+}
+
+.dsgmp-elementor-preview-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #FF6B36 0%, #e55a2b 100%);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.dsgmp-elementor-preview-text {
+    flex: 1;
+}
+
+.dsgmp-elementor-preview-text strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 4px;
+}
+
+.dsgmp-elementor-preview-text p {
+    margin: 0;
+    font-size: 12px;
+    color: #646970;
+    line-height: 1.4;
+}
+
+.elementor-control-dsgmp_map_height .elementor-slider-input-wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.elementor-control-dsgmp_map_height .elementor-slider-input-wrapper .elementor-slider {
+    flex: 1;
+}

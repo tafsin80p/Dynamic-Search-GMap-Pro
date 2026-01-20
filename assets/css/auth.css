@@ -1,0 +1,289 @@
+/* Specialist Authentication Styles */
+
+/* Popup/Modal Container Styles */
+.dsgmp-auth-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.dsgmp-auth-logged-in {
+    padding: 30px;
+    text-align: center;
+}
+
+.dsgmp-auth-logged-in p {
+    margin-bottom: 15px;
+}
+
+.dsgmp-auth-tabs {
+    display: flex;
+    border-bottom: 2px solid #e0e0e0;
+    background: #f5f5f5;
+}
+
+.dsgmp-auth-tab {
+    flex: 1;
+    padding: 15px 20px;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s ease;
+}
+
+.dsgmp-auth-tab:hover {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.dsgmp-auth-tab.active {
+    color: #FF6B36;
+    border-bottom-color: #FF6B36;
+    background: #fff;
+}
+
+.dsgmp-auth-content {
+    padding: 30px;
+}
+
+.dsgmp-auth-panel {
+    display: none;
+}
+
+.dsgmp-auth-panel.active {
+    display: block;
+}
+
+.dsgmp-auth-form {
+    width: 100%;
+}
+
+.dsgmp-form-message {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    display: none;
+}
+
+.dsgmp-form-message.show {
+    display: block;
+}
+
+.dsgmp-form-message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.dsgmp-form-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.dsgmp-form-group {
+    margin-bottom: 20px;
+}
+
+.dsgmp-form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.dsgmp-form-row .dsgmp-form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.dsgmp-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+.dsgmp-form-group input[type="text"],
+.dsgmp-form-group input[type="email"],
+.dsgmp-form-group input[type="password"],
+.dsgmp-form-group input[type="tel"],
+.dsgmp-form-group input[type="url"],
+.dsgmp-form-group select,
+.dsgmp-form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.dsgmp-form-group input:focus,
+.dsgmp-form-group select:focus,
+.dsgmp-form-group textarea:focus {
+    outline: none;
+    border-color: #FF6B36;
+    box-shadow: 0 0 0 3px rgba(255, 107, 54, 0.1);
+}
+
+.dsgmp-form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.dsgmp-form-group .description {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #666;
+    font-style: italic;
+}
+
+.dsgmp-form-group input[type="checkbox"] {
+    margin-right: 8px;
+    width: auto;
+}
+
+.dsgmp-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #FF6B36;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+}
+
+.dsgmp-btn:hover {
+    background: #e55a2b;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(255, 107, 54, 0.3);
+}
+
+.dsgmp-btn:active {
+    transform: translateY(0);
+}
+
+.dsgmp-btn-primary {
+    width: 100%;
+    padding: 14px 30px;
+}
+
+.dsgmp-btn-secondary {
+    background: #6c757d;
+    color: #fff;
+}
+
+.dsgmp-btn-secondary:hover {
+    background: #5a6268;
+}
+
+.dsgmp-form-footer {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.dsgmp-form-footer a {
+    color: #FF6B36;
+    text-decoration: none;
+}
+
+.dsgmp-form-footer a:hover {
+    text-decoration: underline;
+}
+
+.dsgmp-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.dsgmp-btn:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Loading state */
+.dsgmp-btn.loading {
+    position: relative;
+    color: transparent;
+}
+
+.dsgmp-btn.loading::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    left: 50%;
+    margin-left: -10px;
+    margin-top: -10px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: dsgmp-spin 0.8s linear infinite;
+}
+
+@keyframes dsgmp-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive */
+/* Ensure styles work in popups/modals */
+.modal .dsgmp-auth-container,
+.popup .dsgmp-auth-container,
+.dsgmp-popup .dsgmp-auth-container,
+#dsgmp-auth-popup .dsgmp-auth-container {
+    margin: 0;
+    max-width: 100%;
+    box-shadow: none;
+}
+
+/* Popup-specific adjustments */
+.modal .dsgmp-auth-content,
+.popup .dsgmp-auth-content,
+.dsgmp-popup .dsgmp-auth-content {
+    padding: 20px;
+}
+
+.modal .dsgmp-auth-tabs,
+.popup .dsgmp-auth-tabs,
+.dsgmp-popup .dsgmp-auth-tabs {
+    margin: -20px -20px 20px -20px;
+}
+
+@media (max-width: 768px) {
+    .dsgmp-auth-container {
+        margin: 20px;
+        max-width: 100%;
+    }
+    
+    .dsgmp-auth-content {
+        padding: 20px;
+    }
+    
+    .dsgmp-form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .dsgmp-form-row .dsgmp-form-group {
+        margin-bottom: 20px;
+    }
+}
